@@ -1,0 +1,66 @@
+{
+  "params": 23229,
+  "guard": {
+    "hidden": 32,
+    "latent": 32,
+    "epochs": 1,
+    "lr": 0.001
+  },
+  "scope": {
+    "state": 24,
+    "embed": 12,
+    "head": 48,
+    "branches": 1,
+    "epochs": 50,
+    "lr": 0.0005,
+    "ring": "slow"
+  },
+  "router": {
+    "ncal": 10,
+    "C": 1,
+    "class_weight": null
+  },
+  "neural_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "gate_draws": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "window_seconds": 1,
+  "sequence_length": 40,
+  "stride": 1,
+  "primary": [
+    "driving_cal",
+    42,
+    42
+  ],
+  "arms": [
+    "driving_cal",
+    "indoors_cal"
+  ],
+  "scope_features_zero_based": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "scope_batch": 256,
+  "guard_batch": 8,
+  "quantile": 0.999,
+  "scale": "RMS around threshold",
+  "decision": "margin > 0",
+  "tree": {
+    "depth": 1,
+    "min_samples_leaf": 20,
+    "max_observed_disagreements": 0
+  },
+  "score_tolerance": 1e-06
+}

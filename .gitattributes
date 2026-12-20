@@ -1,0 +1,7 @@
+# Keep the archived input bytes stable on every platform.
+* text=auto eol=lf
+*.npz binary
+*.csv text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+SHA256SUMS text eol=lf

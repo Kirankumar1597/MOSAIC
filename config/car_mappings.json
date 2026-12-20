@@ -1,0 +1,17 @@
+{
+  "guard": {
+    "threshold": 684.740165649414,
+    "scale": 0.909088134765625,
+    "scale_rule": "training_iqr"
+  },
+  "core": {
+    "threshold": 220.37436662483827,
+    "scale": 19.823245920427055,
+    "scale_rule": "training_iqr"
+  },
+  "gap": {
+    "threshold": 168.91540129652907,
+    "scale": 35.197363026245384,
+    "scale_rule": "training_iqr"
+  }
+}

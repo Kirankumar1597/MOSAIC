@@ -1,0 +1,42 @@
+{
+  "driving_01_injected.pcap": {
+    "file": "driving_01_injected.pcap",
+    "sha256": "55e7800df023a274d308e66132630fd2b675c60fbe4316ea4fa554eb38e97f00"
+  },
+  "driving_01_original.pcap": {
+    "file": "driving_01_original.pcap",
+    "sha256": "4c72a25c38e6c545c2846af0e2f43e8ba2a6497f86bda9ea7281aa463822546d"
+  },
+  "driving_02_injected.pcap": {
+    "file": "driving_02_injected.pcap",
+    "sha256": "8c6487a804ba0b1c54299f89f0e319fe49d31dc989c815ba81fbb23aba6e010c"
+  },
+  "driving_02_original.pcap": {
+    "file": "driving_02_original.pcap",
+    "sha256": "cbfb36d3ad04bc9ee0b2445c14cd37314ed94589b59c1d221317129a7197c72d"
+  },
+  "indoors_01_injected.pcap": {
+    "file": "indoors_01_injected.pcap",
+    "sha256": "6ab5316f8ca4a0d6882ec7ea9c4e33467ea185bcd08d8cd19c20b7255f475d6c"
+  },
+  "indoors_01_original.pcap": {
+    "file": "indoors_01_original.pcap",
+    "sha256": "0099cecc3ed74051b6acf770b7ed5b9858e2db570d68c8890a22aa31563f66cc"
+  },
+  "indoors_02_injected.pcap": {
+    "file": "indoors_02_injected.pcap",
+    "sha256": "48dda9ec1f8b75e4510e44052662536bbe9de06bc4f200d2a598acdc88103ea8"
+  },
+  "indoors_02_original.pcap": {
+    "file": "indoors_02_original.pcap",
+    "sha256": "0d2c31418c9335c3b2d9239043bb76f48a73cbae0ded8a1501f5821f2db8bfaa"
+  },
+  "TOW-IDS-test": {
+    "file": "Automotive_Ethernet_with_Attack_original_10_17_20_04_test.pcap",
+    "sha256": "7cf9aaf9158ae9809edac2b562fff568526151ad9eec756ee005af674a13d3ac"
+  },
+  "TOW-IDS-train": {
+    "file": "Automotive_Ethernet_with_Attack_original_10_17_19_50_training.pcap",
+    "sha256": "b1796c35ac3249517f8f19b6c6b725d07fee49b1494e2d5d107cc3fa53efe5d2"
+  }
+}

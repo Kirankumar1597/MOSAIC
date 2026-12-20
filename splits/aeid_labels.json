@@ -1,0 +1,852 @@
+[
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 42,
+    "draw": 42,
+    "ids": [
+      "driving_01_injected.pcap::1261",
+      "TOW-IDS-train::316",
+      "indoors_01_injected.pcap::436",
+      "driving_01_injected.pcap::95",
+      "indoors_01_injected.pcap::483",
+      "driving_01_injected.pcap::1312",
+      "driving_01_injected.pcap::4",
+      "indoors_01_original.pcap::467",
+      "driving_01_injected.pcap::1233",
+      "indoors_01_injected.pcap::469"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 42,
+    "draw": 43,
+    "ids": [
+      "indoors_01_injected.pcap::411",
+      "driving_01_injected.pcap::1305",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::485",
+      "indoors_01_original.pcap::478",
+      "driving_01_injected.pcap::110",
+      "driving_01_injected.pcap::1232",
+      "driving_01_injected.pcap::3",
+      "driving_01_injected.pcap::1169",
+      "driving_01_injected.pcap::83"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 42,
+    "draw": 44,
+    "ids": [
+      "driving_01_injected.pcap::1235",
+      "indoors_01_injected.pcap::466",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::453",
+      "driving_01_injected.pcap::1137",
+      "driving_01_injected.pcap::84",
+      "driving_01_injected.pcap::0",
+      "indoors_01_original.pcap::465",
+      "indoors_01_injected.pcap::489",
+      "driving_01_injected.pcap::1347"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 42,
+    "draw": 45,
+    "ids": [
+      "driving_01_injected.pcap::1397",
+      "indoors_01_injected.pcap::476",
+      "TOW-IDS-train::325",
+      "driving_01_injected.pcap::113",
+      "indoors_01_injected.pcap::439",
+      "indoors_01_original.pcap::464",
+      "driving_01_injected.pcap::1219",
+      "driving_01_injected.pcap::1195",
+      "driving_01_injected.pcap::1",
+      "indoors_01_injected.pcap::468"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 42,
+    "draw": 46,
+    "ids": [
+      "driving_01_injected.pcap::1147",
+      "indoors_01_injected.pcap::481",
+      "TOW-IDS-train::317",
+      "driving_01_injected.pcap::100",
+      "indoors_01_injected.pcap::465",
+      "driving_01_injected.pcap::1316",
+      "indoors_01_injected.pcap::436",
+      "driving_01_injected.pcap::4",
+      "indoors_01_original.pcap::478",
+      "driving_01_injected.pcap::1217"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 43,
+    "draw": 42,
+    "ids": [
+      "driving_01_injected.pcap::1261",
+      "TOW-IDS-train::316",
+      "indoors_01_injected.pcap::436",
+      "driving_01_injected.pcap::95",
+      "indoors_01_injected.pcap::483",
+      "driving_01_injected.pcap::1312",
+      "driving_01_injected.pcap::4",
+      "indoors_01_original.pcap::467",
+      "driving_01_injected.pcap::1233",
+      "indoors_01_injected.pcap::469"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 43,
+    "draw": 43,
+    "ids": [
+      "indoors_01_injected.pcap::411",
+      "driving_01_injected.pcap::1305",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::485",
+      "indoors_01_original.pcap::478",
+      "driving_01_injected.pcap::110",
+      "driving_01_injected.pcap::1232",
+      "driving_01_injected.pcap::3",
+      "driving_01_injected.pcap::1169",
+      "driving_01_injected.pcap::83"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 43,
+    "draw": 44,
+    "ids": [
+      "driving_01_injected.pcap::1235",
+      "indoors_01_injected.pcap::466",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::453",
+      "driving_01_injected.pcap::1137",
+      "driving_01_injected.pcap::84",
+      "driving_01_injected.pcap::0",
+      "indoors_01_original.pcap::465",
+      "indoors_01_injected.pcap::489",
+      "driving_01_injected.pcap::1347"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 43,
+    "draw": 45,
+    "ids": [
+      "driving_01_injected.pcap::1397",
+      "indoors_01_injected.pcap::476",
+      "TOW-IDS-train::325",
+      "driving_01_injected.pcap::113",
+      "indoors_01_injected.pcap::439",
+      "indoors_01_original.pcap::464",
+      "driving_01_injected.pcap::1219",
+      "driving_01_injected.pcap::1195",
+      "driving_01_injected.pcap::1",
+      "indoors_01_injected.pcap::468"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 43,
+    "draw": 46,
+    "ids": [
+      "driving_01_injected.pcap::1147",
+      "indoors_01_injected.pcap::481",
+      "TOW-IDS-train::317",
+      "driving_01_injected.pcap::100",
+      "indoors_01_injected.pcap::465",
+      "driving_01_injected.pcap::1316",
+      "indoors_01_injected.pcap::436",
+      "driving_01_injected.pcap::4",
+      "indoors_01_original.pcap::478",
+      "driving_01_injected.pcap::1217"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 44,
+    "draw": 42,
+    "ids": [
+      "driving_01_injected.pcap::1261",
+      "TOW-IDS-train::316",
+      "indoors_01_injected.pcap::436",
+      "driving_01_injected.pcap::95",
+      "indoors_01_injected.pcap::484",
+      "driving_01_injected.pcap::1312",
+      "driving_01_injected.pcap::4",
+      "indoors_01_original.pcap::465",
+      "driving_01_injected.pcap::1253",
+      "indoors_01_injected.pcap::472"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 44,
+    "draw": 43,
+    "ids": [
+      "driving_01_injected.pcap::1309",
+      "indoors_01_injected.pcap::463",
+      "TOW-IDS-train::314",
+      "driving_01_injected.pcap::102",
+      "indoors_01_injected.pcap::424",
+      "indoors_01_injected.pcap::493",
+      "driving_01_injected.pcap::1232",
+      "indoors_01_original.pcap::475",
+      "driving_01_injected.pcap::3",
+      "driving_01_injected.pcap::1269"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 44,
+    "draw": 44,
+    "ids": [
+      "indoors_01_injected.pcap::428",
+      "driving_01_injected.pcap::1250",
+      "driving_01_injected.pcap::1137",
+      "TOW-IDS-train::316",
+      "indoors_01_injected.pcap::473",
+      "driving_01_injected.pcap::101",
+      "driving_01_injected.pcap::3",
+      "indoors_01_original.pcap::474",
+      "driving_01_injected.pcap::1203",
+      "indoors_01_injected.pcap::470"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 44,
+    "draw": 45,
+    "ids": [
+      "driving_01_injected.pcap::1397",
+      "indoors_01_injected.pcap::476",
+      "TOW-IDS-train::325",
+      "driving_01_injected.pcap::113",
+      "indoors_01_injected.pcap::439",
+      "indoors_01_original.pcap::477",
+      "driving_01_injected.pcap::1236",
+      "driving_01_injected.pcap::1215",
+      "driving_01_injected.pcap::4",
+      "indoors_01_injected.pcap::472"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 44,
+    "draw": 46,
+    "ids": [
+      "indoors_01_injected.pcap::413",
+      "driving_01_injected.pcap::1281",
+      "TOW-IDS-train::317",
+      "indoors_01_injected.pcap::473",
+      "driving_01_injected.pcap::100",
+      "indoors_01_original.pcap::463",
+      "driving_01_injected.pcap::1171",
+      "indoors_01_injected.pcap::502",
+      "driving_01_injected.pcap::3",
+      "driving_01_injected.pcap::1231"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 45,
+    "draw": 42,
+    "ids": [
+      "driving_01_injected.pcap::1261",
+      "TOW-IDS-train::316",
+      "indoors_01_injected.pcap::436",
+      "driving_01_injected.pcap::95",
+      "indoors_01_injected.pcap::483",
+      "driving_01_injected.pcap::1312",
+      "driving_01_injected.pcap::4",
+      "indoors_01_original.pcap::467",
+      "driving_01_injected.pcap::1233",
+      "indoors_01_injected.pcap::469"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 45,
+    "draw": 43,
+    "ids": [
+      "indoors_01_injected.pcap::411",
+      "driving_01_injected.pcap::1305",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::485",
+      "indoors_01_original.pcap::478",
+      "driving_01_injected.pcap::110",
+      "driving_01_injected.pcap::1232",
+      "driving_01_injected.pcap::3",
+      "driving_01_injected.pcap::1169",
+      "driving_01_injected.pcap::83"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 45,
+    "draw": 44,
+    "ids": [
+      "driving_01_injected.pcap::1235",
+      "indoors_01_injected.pcap::466",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::453",
+      "driving_01_injected.pcap::1137",
+      "driving_01_injected.pcap::84",
+      "driving_01_injected.pcap::0",
+      "indoors_01_original.pcap::465",
+      "indoors_01_injected.pcap::489",
+      "driving_01_injected.pcap::1347"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 45,
+    "draw": 45,
+    "ids": [
+      "driving_01_injected.pcap::1397",
+      "indoors_01_injected.pcap::476",
+      "TOW-IDS-train::325",
+      "driving_01_injected.pcap::113",
+      "indoors_01_injected.pcap::439",
+      "indoors_01_original.pcap::464",
+      "driving_01_injected.pcap::1219",
+      "driving_01_injected.pcap::1195",
+      "driving_01_injected.pcap::1",
+      "indoors_01_injected.pcap::468"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 45,
+    "draw": 46,
+    "ids": [
+      "driving_01_injected.pcap::1147",
+      "indoors_01_injected.pcap::481",
+      "TOW-IDS-train::317",
+      "driving_01_injected.pcap::100",
+      "indoors_01_injected.pcap::465",
+      "driving_01_injected.pcap::1316",
+      "indoors_01_injected.pcap::436",
+      "driving_01_injected.pcap::4",
+      "indoors_01_original.pcap::478",
+      "driving_01_injected.pcap::1217"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 46,
+    "draw": 42,
+    "ids": [
+      "driving_01_injected.pcap::1261",
+      "TOW-IDS-train::316",
+      "indoors_01_injected.pcap::436",
+      "driving_01_injected.pcap::95",
+      "indoors_01_injected.pcap::483",
+      "driving_01_injected.pcap::1312",
+      "driving_01_injected.pcap::4",
+      "indoors_01_original.pcap::467",
+      "driving_01_injected.pcap::1233",
+      "indoors_01_injected.pcap::469"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 46,
+    "draw": 43,
+    "ids": [
+      "indoors_01_injected.pcap::411",
+      "driving_01_injected.pcap::1305",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::485",
+      "indoors_01_original.pcap::478",
+      "driving_01_injected.pcap::110",
+      "driving_01_injected.pcap::1232",
+      "driving_01_injected.pcap::3",
+      "driving_01_injected.pcap::1169",
+      "driving_01_injected.pcap::83"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 46,
+    "draw": 44,
+    "ids": [
+      "driving_01_injected.pcap::1235",
+      "indoors_01_injected.pcap::466",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::453",
+      "driving_01_injected.pcap::1137",
+      "driving_01_injected.pcap::84",
+      "driving_01_injected.pcap::0",
+      "indoors_01_original.pcap::465",
+      "indoors_01_injected.pcap::489",
+      "driving_01_injected.pcap::1347"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 46,
+    "draw": 45,
+    "ids": [
+      "driving_01_injected.pcap::1397",
+      "indoors_01_injected.pcap::476",
+      "TOW-IDS-train::325",
+      "driving_01_injected.pcap::113",
+      "indoors_01_injected.pcap::439",
+      "indoors_01_original.pcap::464",
+      "driving_01_injected.pcap::1219",
+      "driving_01_injected.pcap::1195",
+      "driving_01_injected.pcap::1",
+      "indoors_01_injected.pcap::468"
+    ]
+  },
+  {
+    "allocation": "driving_cal",
+    "label_source_seed": 46,
+    "draw": 46,
+    "ids": [
+      "driving_01_injected.pcap::1147",
+      "indoors_01_injected.pcap::481",
+      "TOW-IDS-train::317",
+      "driving_01_injected.pcap::100",
+      "indoors_01_injected.pcap::465",
+      "driving_01_injected.pcap::1316",
+      "indoors_01_injected.pcap::436",
+      "driving_01_injected.pcap::4",
+      "indoors_01_original.pcap::478",
+      "driving_01_injected.pcap::1217"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 42,
+    "draw": 42,
+    "ids": [
+      "driving_01_injected.pcap::1264",
+      "indoors_01_injected.pcap::492",
+      "TOW-IDS-train::325",
+      "indoors_01_injected.pcap::107",
+      "indoors_01_original.pcap::468",
+      "indoors_01_injected.pcap::425",
+      "driving_01_injected.pcap::1238",
+      "indoors_01_injected.pcap::82",
+      "driving_01_injected.pcap::1324",
+      "indoors_01_injected.pcap::467"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 42,
+    "draw": 43,
+    "ids": [
+      "indoors_01_injected.pcap::411",
+      "driving_01_injected.pcap::1300",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::494",
+      "indoors_01_original.pcap::478",
+      "indoors_01_injected.pcap::91",
+      "driving_01_injected.pcap::1169",
+      "driving_01_injected.pcap::1218",
+      "indoors_01_injected.pcap::107",
+      "indoors_01_injected.pcap::463"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 42,
+    "draw": 44,
+    "ids": [
+      "indoors_01_injected.pcap::467",
+      "driving_01_injected.pcap::1137",
+      "TOW-IDS-train::316",
+      "indoors_01_injected.pcap::80",
+      "indoors_01_injected.pcap::426",
+      "indoors_01_original.pcap::465",
+      "driving_01_injected.pcap::1357",
+      "driving_01_injected.pcap::1239",
+      "indoors_01_injected.pcap::79",
+      "indoors_01_injected.pcap::495"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 42,
+    "draw": 45,
+    "ids": [
+      "driving_01_injected.pcap::1227",
+      "driving_01_injected.pcap::1383",
+      "indoors_01_injected.pcap::463",
+      "TOW-IDS-train::318",
+      "indoors_01_injected.pcap::442",
+      "indoors_01_injected.pcap::76",
+      "indoors_01_original.pcap::477",
+      "driving_01_injected.pcap::1302",
+      "indoors_01_injected.pcap::99",
+      "indoors_01_injected.pcap::494"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 42,
+    "draw": 46,
+    "ids": [
+      "driving_01_injected.pcap::1147",
+      "indoors_01_injected.pcap::481",
+      "TOW-IDS-train::317",
+      "indoors_01_injected.pcap::103",
+      "driving_01_injected.pcap::1234",
+      "indoors_01_injected.pcap::418",
+      "indoors_01_original.pcap::478",
+      "indoors_01_injected.pcap::83",
+      "driving_01_injected.pcap::1367",
+      "indoors_01_injected.pcap::471"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 43,
+    "draw": 42,
+    "ids": [
+      "driving_01_injected.pcap::1264",
+      "indoors_01_injected.pcap::492",
+      "TOW-IDS-train::325",
+      "indoors_01_injected.pcap::107",
+      "indoors_01_original.pcap::468",
+      "indoors_01_injected.pcap::425",
+      "driving_01_injected.pcap::1238",
+      "indoors_01_injected.pcap::82",
+      "driving_01_injected.pcap::1324",
+      "indoors_01_injected.pcap::467"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 43,
+    "draw": 43,
+    "ids": [
+      "indoors_01_injected.pcap::411",
+      "driving_01_injected.pcap::1300",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::494",
+      "indoors_01_original.pcap::478",
+      "indoors_01_injected.pcap::91",
+      "driving_01_injected.pcap::1169",
+      "driving_01_injected.pcap::1218",
+      "indoors_01_injected.pcap::107",
+      "indoors_01_injected.pcap::463"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 43,
+    "draw": 44,
+    "ids": [
+      "indoors_01_injected.pcap::467",
+      "driving_01_injected.pcap::1137",
+      "TOW-IDS-train::316",
+      "indoors_01_injected.pcap::80",
+      "indoors_01_injected.pcap::426",
+      "indoors_01_original.pcap::465",
+      "driving_01_injected.pcap::1357",
+      "driving_01_injected.pcap::1239",
+      "indoors_01_injected.pcap::79",
+      "indoors_01_injected.pcap::495"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 43,
+    "draw": 45,
+    "ids": [
+      "driving_01_injected.pcap::1227",
+      "driving_01_injected.pcap::1383",
+      "indoors_01_injected.pcap::463",
+      "TOW-IDS-train::318",
+      "indoors_01_injected.pcap::442",
+      "indoors_01_injected.pcap::76",
+      "indoors_01_original.pcap::477",
+      "driving_01_injected.pcap::1302",
+      "indoors_01_injected.pcap::99",
+      "indoors_01_injected.pcap::494"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 43,
+    "draw": 46,
+    "ids": [
+      "driving_01_injected.pcap::1147",
+      "indoors_01_injected.pcap::481",
+      "TOW-IDS-train::317",
+      "indoors_01_injected.pcap::103",
+      "driving_01_injected.pcap::1234",
+      "indoors_01_injected.pcap::418",
+      "indoors_01_original.pcap::478",
+      "indoors_01_injected.pcap::83",
+      "driving_01_injected.pcap::1367",
+      "indoors_01_injected.pcap::471"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 44,
+    "draw": 42,
+    "ids": [
+      "driving_01_injected.pcap::1264",
+      "indoors_01_injected.pcap::492",
+      "TOW-IDS-train::325",
+      "indoors_01_injected.pcap::107",
+      "indoors_01_original.pcap::476",
+      "indoors_01_injected.pcap::427",
+      "driving_01_injected.pcap::1254",
+      "indoors_01_injected.pcap::97",
+      "driving_01_injected.pcap::1311",
+      "indoors_01_injected.pcap::470"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 44,
+    "draw": 43,
+    "ids": [
+      "driving_01_injected.pcap::1146",
+      "indoors_01_injected.pcap::110",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::494",
+      "indoors_01_injected.pcap::98",
+      "driving_01_injected.pcap::1232",
+      "indoors_01_original.pcap::465",
+      "indoors_01_injected.pcap::464",
+      "driving_01_injected.pcap::1327",
+      "indoors_01_injected.pcap::102"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 44,
+    "draw": 44,
+    "ids": [
+      "indoors_01_injected.pcap::493",
+      "driving_01_injected.pcap::1137",
+      "TOW-IDS-train::316",
+      "indoors_01_injected.pcap::439",
+      "indoors_01_injected.pcap::92",
+      "driving_01_injected.pcap::1368",
+      "indoors_01_original.pcap::474",
+      "driving_01_injected.pcap::1239",
+      "indoors_01_injected.pcap::470",
+      "indoors_01_injected.pcap::106"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 44,
+    "draw": 45,
+    "ids": [
+      "indoors_01_injected.pcap::418",
+      "driving_01_injected.pcap::1383",
+      "TOW-IDS-train::325",
+      "indoors_01_injected.pcap::72",
+      "indoors_01_injected.pcap::468",
+      "driving_01_injected.pcap::1305",
+      "indoors_01_original.pcap::473",
+      "indoors_01_injected.pcap::108",
+      "driving_01_injected.pcap::1231",
+      "indoors_01_injected.pcap::474"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 44,
+    "draw": 46,
+    "ids": [
+      "driving_01_injected.pcap::1147",
+      "indoors_01_injected.pcap::481",
+      "TOW-IDS-train::317",
+      "indoors_01_injected.pcap::103",
+      "driving_01_injected.pcap::1234",
+      "indoors_01_injected.pcap::418",
+      "indoors_01_original.pcap::477",
+      "indoors_01_injected.pcap::99",
+      "driving_01_injected.pcap::1367",
+      "indoors_01_injected.pcap::471"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 45,
+    "draw": 42,
+    "ids": [
+      "driving_01_injected.pcap::1264",
+      "indoors_01_injected.pcap::492",
+      "TOW-IDS-train::325",
+      "indoors_01_injected.pcap::107",
+      "indoors_01_original.pcap::468",
+      "indoors_01_injected.pcap::425",
+      "driving_01_injected.pcap::1238",
+      "indoors_01_injected.pcap::82",
+      "driving_01_injected.pcap::1324",
+      "indoors_01_injected.pcap::467"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 45,
+    "draw": 43,
+    "ids": [
+      "indoors_01_injected.pcap::411",
+      "driving_01_injected.pcap::1300",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::494",
+      "indoors_01_original.pcap::478",
+      "indoors_01_injected.pcap::91",
+      "driving_01_injected.pcap::1169",
+      "driving_01_injected.pcap::1218",
+      "indoors_01_injected.pcap::107",
+      "indoors_01_injected.pcap::463"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 45,
+    "draw": 44,
+    "ids": [
+      "indoors_01_injected.pcap::467",
+      "driving_01_injected.pcap::1137",
+      "TOW-IDS-train::316",
+      "indoors_01_injected.pcap::80",
+      "indoors_01_injected.pcap::426",
+      "indoors_01_original.pcap::465",
+      "driving_01_injected.pcap::1357",
+      "driving_01_injected.pcap::1239",
+      "indoors_01_injected.pcap::79",
+      "indoors_01_injected.pcap::495"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 45,
+    "draw": 45,
+    "ids": [
+      "driving_01_injected.pcap::1227",
+      "driving_01_injected.pcap::1383",
+      "indoors_01_injected.pcap::463",
+      "TOW-IDS-train::318",
+      "indoors_01_injected.pcap::442",
+      "indoors_01_injected.pcap::76",
+      "indoors_01_original.pcap::477",
+      "driving_01_injected.pcap::1302",
+      "indoors_01_injected.pcap::99",
+      "indoors_01_injected.pcap::494"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 45,
+    "draw": 46,
+    "ids": [
+      "driving_01_injected.pcap::1147",
+      "indoors_01_injected.pcap::481",
+      "TOW-IDS-train::317",
+      "indoors_01_injected.pcap::103",
+      "driving_01_injected.pcap::1234",
+      "indoors_01_injected.pcap::418",
+      "indoors_01_original.pcap::478",
+      "indoors_01_injected.pcap::83",
+      "driving_01_injected.pcap::1367",
+      "indoors_01_injected.pcap::471"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 46,
+    "draw": 42,
+    "ids": [
+      "driving_01_injected.pcap::1264",
+      "indoors_01_injected.pcap::492",
+      "TOW-IDS-train::325",
+      "indoors_01_injected.pcap::107",
+      "indoors_01_original.pcap::468",
+      "indoors_01_injected.pcap::425",
+      "driving_01_injected.pcap::1238",
+      "indoors_01_injected.pcap::82",
+      "driving_01_injected.pcap::1324",
+      "indoors_01_injected.pcap::467"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 46,
+    "draw": 43,
+    "ids": [
+      "indoors_01_injected.pcap::411",
+      "driving_01_injected.pcap::1300",
+      "TOW-IDS-train::314",
+      "indoors_01_injected.pcap::494",
+      "indoors_01_original.pcap::478",
+      "indoors_01_injected.pcap::91",
+      "driving_01_injected.pcap::1169",
+      "driving_01_injected.pcap::1218",
+      "indoors_01_injected.pcap::107",
+      "indoors_01_injected.pcap::463"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 46,
+    "draw": 44,
+    "ids": [
+      "indoors_01_injected.pcap::467",
+      "driving_01_injected.pcap::1137",
+      "TOW-IDS-train::316",
+      "indoors_01_injected.pcap::80",
+      "indoors_01_injected.pcap::426",
+      "indoors_01_original.pcap::465",
+      "driving_01_injected.pcap::1357",
+      "driving_01_injected.pcap::1239",
+      "indoors_01_injected.pcap::79",
+      "indoors_01_injected.pcap::495"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 46,
+    "draw": 45,
+    "ids": [
+      "driving_01_injected.pcap::1227",
+      "driving_01_injected.pcap::1383",
+      "indoors_01_injected.pcap::463",
+      "TOW-IDS-train::318",
+      "indoors_01_injected.pcap::442",
+      "indoors_01_injected.pcap::76",
+      "indoors_01_original.pcap::477",
+      "driving_01_injected.pcap::1302",
+      "indoors_01_injected.pcap::99",
+      "indoors_01_injected.pcap::494"
+    ]
+  },
+  {
+    "allocation": "indoors_cal",
+    "label_source_seed": 46,
+    "draw": 46,
+    "ids": [
+      "driving_01_injected.pcap::1147",
+      "indoors_01_injected.pcap::481",
+      "TOW-IDS-train::317",
+      "indoors_01_injected.pcap::103",
+      "driving_01_injected.pcap::1234",
+      "indoors_01_injected.pcap::418",
+      "indoors_01_original.pcap::478",
+      "indoors_01_injected.pcap::83",
+      "driving_01_injected.pcap::1367",
+      "indoors_01_injected.pcap::471"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software and record the Git commit used in your experiments."
+title: "MOSAIC: Modality-Matched Mixture of Experts for Intrusion Detection in Automotive Ethernet Networks"
+type: software
+authors:
+  - family-names: Raveendiran
+    given-names: Kirankumar
+  - family-names: Pasricha
+    given-names: Sudeep
+keywords:
+  - automotive Ethernet
+  - intrusion detection
+  - mixture of experts
+  - CAN
+  - reproducibility

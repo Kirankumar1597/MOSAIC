@@ -1,0 +1,27 @@
+# Protocol and file guide
+
+## Sequence identities and partitions
+
+All window indices are zero-based, in seconds, with an exclusive stop. Each context spans 40 one-second windows with unit stride. An attack in any window makes the sequence positive. Consecutive contexts can share 39 windows within the same role. The unit of partitioning is the recording block. No sequence crosses a block boundary or an excluded interval.
+
+For Ethernet, `blocks.csv` specifies retained intervals. `windows.csv` distinguishes assigned roles from retained roles and marks content exclusions. `sequences.csv` gives the final identities and ground truth in evaluation order within each role. The verifier checks boundaries and disjoint window identities using those files. Known replay templates can recur across roles. The data support known-template evaluation. Overlapping contexts are dependent, and development used these recordings. The main results are regression checks, with limited evidence about unseen vehicles and attacks.
+
+The two allocations differ in the assignment of replay onset contexts to development roles. Their names identify which environment supplies the initial replay onset for calibration. Other calibration examples can come from both environments. Both allocations use the same 4,663 test identities. The primary allocation is driving_cal. It has 673 training, 1,108 validation and 988 calibration sequences. The alternate allocation has 673, 1,117 and 979 respectively. SCOPE trains on the 631 benign AVTP training sequences. GUARD uses all 673.
+
+## AEID scoring
+
+The default neural seed and calibration draw are both 42. Five neural seeds and five draws per allocation yield 50 gate fits. The unweighted logistic gate uses C = 1 and ten acquired disagreement labels. The 48 features are per-sequence means, standard deviations, minima and maxima of the 12 native window aggregates, in that order. Aggregate semantics vary by source. GUARD uses four node features in a separate graph representation. SCOPE uses zero-based aggregate positions 7 through 10. Expert scores are the posterior-mean graph loss averaged over the context and the sum of squared final-window prediction residuals, respectively.
+
+For each expert, subtract its 99.9th percentile benign training score and divide by the root mean square deviation around that threshold. A positive margin raises an alert. Hard selection chooses GUARD for a nonnegative gate logit and SCOPE otherwise. For the cascade, a tree is fitted on calibration cases routed to GUARD. Tree features consist of the standardized summaries, gate logit and SCOPE margin. The primary split uses the SCOPE margin. A leaf permits bypass only with at least 20 examples and zero observed disagreements. With eligible leaves, the cascade evaluates SCOPE first and calls GUARD for GUARD selections outside the bypass region. Without an eligible leaf it uses hard selection directly. Agreement can be wrong on future data.
+
+Both policies preserve the same binary decisions in the primary evaluation. A decision-tree split adds no neural or logistic coefficients. The 23,229 stored parameters comprise 21,088 for GUARD, 2,092 for SCOPE and 49 for MAMoE. The auxiliary GRU in GUARD is stored but inactive at inference.
+
+The label manifest identifies the ten acquired disagreement examples per fit. The gate learns which expert is correct using a logistic fit. If the acquired targets contain only one class, the gate selects a constant expert. No disagreements in the available pool lead to a constant SCOPE selector.
+
+## Transfer and CAN
+
+Transfer folder names encode the source and target AVTP environments. TOW-IDS uses a separate held-out test capture. For each direction, train25 and train50 retain the first 25% or 50% of the eligible original-source windows after reservation and content checks. The capture_cal01 and capture_cal02 variants assign the corresponding source injected capture to calibration and the other to validation. In halves_CV and halves_VC, each letter sets the first-half role for source injected captures 01 and 02, respectively. C denotes calibration and V validation. The second half has the other role. Use the final manifests to account for exclusions. Test data receive no calibration fit. The transfer manifests document the source-only experiment. The fitted main AEID weights have seen both environments and must never be used to claim source-only transfer.
+
+The CAN evaluation refits a separate 25,773-parameter configuration. The normal recording gives 467 training contexts. The unique attack-file prefixes and a single shared benign suffix supply calibration and test blocks. The suffix clock starts at the time in `config/car.json` and uses the DoS copy once. Each calibration block and its test block are separated by 39 unused windows. There are 1,638 calibration and 6,953 test contexts. The ten 20-label acquisition lists are in `splits/car/labels.csv`. Stratified and uniform sampling each use five draws. With a constant gate, there are no fitted logistic coefficients.
+
+The fitted mappings in `config/car_mappings.json` transform the scores of GUARD or the applicable SCOPE residual branch to a common scale. The CAN threshold is 0.5. Subtracting 0.5 gives the margin exported by the inference script, with the same positive-margin decision rule as Ethernet. Four uniform draws omit benign labels and flag all 320 benign test sequences. GUARD alone also makes zero errors here. These results describe the CAN adaptation under the evaluated calibration conditions.
