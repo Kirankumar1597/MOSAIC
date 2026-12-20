@@ -119,11 +119,8 @@ This release covers MOSAIC evaluation with fitted models. It excludes raw data, 
 
 ## References
 
-Use [CITATION.cff](CITATION.cff) to cite the software and include the Git commit used. The following works describe the datasets and model components used in this implementation.
+Use [CITATION.cff](CITATION.cff) to cite the software and include the Git commit used. The following works describe the datasets used in this implementation.
 
 1. M. L. Han, B. I. Kwak, and H. K. Kim. “TOW-IDS: Intrusion Detection System Based on Three Overlapped Wavelets for Automotive Ethernet.” IEEE Transactions on Information Forensics and Security, vol. 18, pp. 411–422, 2023.
 2. S. Jeong, B. Jeon, B. Chung, and H. K. Kim. “Convolutional neural network-based intrusion detection system for AVTP streams in automotive Ethernet-based networks.” Vehicular Communications, vol. 29, article 100338, 2021.
 3. E. Seo, H. M. Song, and H. K. Kim. “GIDS: GAN Based Intrusion Detection System for In-Vehicle Network.” Privacy, Security and Trust, 2018. See the [HCRL Car-Hacking dataset](https://ocslab.hksecurity.net/Datasets/car-hacking-dataset).
-4. T. N. Kipf and M. Welling. [Variational Graph Auto-Encoders](https://arxiv.org/abs/1611.07308), 2016.
-5. T. N. Kipf and M. Welling. [Semi-Supervised Classification with Graph Convolutional Networks](https://arxiv.org/abs/1609.02907), ICLR, 2017.
-6. A. Orvieto et al. [Resurrecting Recurrent Neural Networks for Long Sequences](https://proceedings.mlr.press/v202/orvieto23a.html), ICML, 2023.
