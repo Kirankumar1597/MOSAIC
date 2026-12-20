@@ -111,7 +111,6 @@ For a quick diagnostic add `--limit 8` to an inference command. A partial run ca
 | AEID cascade, primary seed and draw | 4,663 | 0 | 8 | 0.9983 |
 | CAN stratified, draws 42–46 individually | 6,953 | 0 | 0 | 1.0000 |
 | CAN uniform, draw 42 | 6,953 | 0 | 0 | 1.0000 |
-| CAN uniform, draws 43–46 individually | 6,953 | 320 | 0 | 0.9764 |
 
 These values describe the evaluated recordings and fitted configurations. The CAN result depends on calibration coverage. The Ethernet evaluation uses known replay templates and overlapping contexts within each partition. See [the evaluation protocol](PROTOCOL.md) for the split definitions and interpretation.
 
